@@ -12,8 +12,8 @@ They are
 ## Key Deliverables
 - A [graphical user interface (GUI)](https://github.com/orcasound/acoustic-separation/tree/main/GUI) that allows any user to pre-process any ".wav" or ".mp3" file using Fourier Transforms or Discrete Wavelet Transforms while offering thorough plot analysis of the audios.
 - [Code to allow any developer to access pre-processing techniques](https://github.com/orcasound/acoustic-separation/blob/main/GUI/transforms.py) without requiring the use of the GUI
-- In-depth examination of [Fourier Transforms for denoising orca calls](https://github.com/orcasound/acoustic-separation/blob/main/Signal%20analysis/Fourier_transforms_analysis.ipynb)
-- In-depth examination of [Discrete Wavelet Transforms for denoising orca calls](https://github.com/orcasound/acoustic-separation/blob/main/Signal%20analysis/Discrete_wavelet_transforms.ipynb)
+- In-depth examination of [Fourier Transforms for denoising orca calls](https://github.com/orcasound/acoustic-separation/blob/499be1959a553155c113f9e89b3661cb4dea6d10/Signal_analysis/Fourier_transforms_analysis.ipynb)
+- In-depth examination of [Discrete Wavelet Transforms for denoising orca calls](https://github.com/orcasound/acoustic-separation/blob/499be1959a553155c113f9e89b3661cb4dea6d10/Signal_analysis/Discrete_wavelet_transforms.ipynb)
 - [Google Drive](https://drive.google.com/drive/folders/1a-YaLSVSjOw7XEYRBfM-tKke5rTxhw14?usp=sharing) containing all the results mentioned in the above examinations
 - [Blog article](https://www.orcasound.net/2022/08/01/how-to-write-your-first-blogpost-from-ambra/) about my GSoC experience
 - [Presentation "Orca call analysis for acoustic separation"](https://docs.google.com/presentation/d/1Ui0kLKgqXg_PvhMLhR9wL6M1Ztb532Fn/edit?usp=sharing&rtpof=true&sd=true) in the workshop "Towards Predicting Whale Movement: A Workshop in Harnessing the Power of Underwater Hydrophone Data for Detecting Whales in an Era of Forecast Models, Machine Learning, Cluster-based Computing, and Citizen Science Engagement",  hosted by the Department of Fisheries and Oceans (Canada), Simon Fraser University, Dalhousie University and Carleton University
